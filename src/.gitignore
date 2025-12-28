@@ -1,0 +1,24 @@
+# --- Python 垃圾文件 ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- 个人配置 ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- 数据安全 (Data Privacy) ---
+# 忽略所有原始实验记录 (防止未发表数据泄露)
+data/raw/lab_records/*.xlsx
+data/raw/lab_records/*.csv
+
+# 但是！保留那个标准模板，让别人知道怎么填
+!data/raw/lab_records/PISA_Lab_Data_Template_v1.xlsx
+
+# 如果你的 raw/literature 里有版权保护的论文原文PDF，也要忽略
+data/raw/literature/*.pdf
+
+# --- 临时文件 ---
+reports/*.png
+# (如果你想展示相图作为示例，可以不忽略 reports)

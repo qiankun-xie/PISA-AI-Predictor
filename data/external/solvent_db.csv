@@ -1,0 +1,6 @@
+Solvent_Name,Epsilon,Solvent_LogP
+Water,78.4,-0.46
+Ethanol,24.5,-0.31
+Methanol,32.7,-0.77
+DMF,36.7,-1.01
+# 以后有新溶剂，直接在这里加一行

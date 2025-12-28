@@ -1,0 +1,8 @@
+Monomer_Name,SMILES
+HPMA,CC(=C)C(=O)OCC(C)O
+BzMA,CC(=C)C(=O)OCC1=CC=CC=C1
+DAAM,CC(=C)C(=O)NC(C)(C)CC(=O)C
+HBMA,CC(=C)C(=O)OCCCC
+TFEMA,CC(=C)C(=O)OCC(F)(F)F
+GlyMA,CC(=C)C(=O)OCC1CO1
+# 以后有新单体，直接在这里加一行
